@@ -134,18 +134,18 @@
     },
     {
       "id": "match-alerts",
-      "name": "NEWS",
-      "version": "0.5.49",
+      "name": "Desporto",
+      "version": "1.0.0",
       "author": "mclaudiopt",
-      "description": "Sport (ESPN), weather (Open-Meteo), news (RSS/Google News) and civil-protection (IPMA/ANEPC) alerts on Samsung TVs via Notification Center.",
+      "description": "Football only (ESPN / API-Football): goals, cards, subs, next fixture. For news, weather and civil protection install News. Other sports removed.",
       "permissions": [],
-      "url": "dist/match-alerts-0.5.49.vplugin",
-      "sha256": "c5a485a2be2685d9f86f541e9bb58da79a95ccd8107a53633ce3b202ab4d6665",
-      "size": 331281,
+      "url": "dist/match-alerts-1.0.0.vplugin",
+      "sha256": "4066549d2748ab8aa66e8fb5df12347371570dddbdc864b4095e9d09a7840d83",
+      "size": 270555,
       "controlCenter": {
-        "label": "NEWS"
+        "label": "Desporto"
       },
-      "signature": "BkOpqmDfAVqqzC7hN0y5UQK6CHiSBENCY4uoUIYGQ9JLIiwt7T/yMO1CVj3jbtU1EAVxBy6TFGF6UjwtraR8TE7CzlAFiWchYG2fyBj3oFIz1rLFADue1Ebu1ZBXCwvTp4hDpoJ2TYmEuPJ+3kLOXiApJA6B5pN0Pmd6FlcUJQjXldnGQGhS7wef04dYZZyXpSRHfjrLO38SCK7CkxLl1AD24e/ussVovSWGT94HxZ9o11KoHiMjFkZNWtciY9LRnGu+3eeb4pREaHxFPrtIZ7tmy9ldUbqey/r+DZ5+QoWysUdN9NqhI6KQ11H27HkcJwxqZ6O9V58qNuLbs89Qzuh18M/XbFj+Ys4QedI8hxYmCdbTmZJGqn7nWQ7nviS6CxmEfG2SE2dSxVYCoSGzQHbtmM/pgPBHKg6fev1VPtNDEcQv36ClSDtDNP/6/SF08gWi1Xl4AIgvMn+iOpy4OUVZ1TIiScKckV3M66GtkRPKZFwitlGHnEf3GCMbAAKa"
+      "signature": "LDbxvp1NC3t1WLCApmQEcJ+bvG/bDMN7U7YBOfNG5VuuQG4Kg52BJF9E7dy+qP1kz9IlIslC3lHCXIv+ZTJATN+jkHzbPmHD9Nu2Xk+x/ApZRRheKra8QyAPfYba6OwxSJHn3WeRlKu0tUapr/D2qZr68uBMyRtNpoDxgpd9UpcBFVOesF8615TpGDfSCGcndazutsAFFRQLtZGK+HMKG2x2GoroHrLki90njgdQf+39S8PrT33L4TqxGdLiGh8tGf0C08h27+vz31y3odNGna8Qtz4y9APoAvtALtMvaIu/hTx72HSdvsTA+YFtSwfdv40Bza5SharbFyFuqQv6S422ayZ5MR6WEKgJ2vlGN/vXVZgEYyRxhVeY7IccREuNcKjocDdw3fAW4r7L7xh8CUdo/TujTo712red2i48/OpZ+GbSagm+TXunxEP4vyReQZ8jbgAE1EQsFXgjCHlL5OSDOFKAu2p67G0mC+guTAeECvX6BxUHfemdAEfFvNTh"
     },
     {
       "id": "news-alerts",
