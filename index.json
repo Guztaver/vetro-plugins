@@ -290,16 +290,16 @@
     {
       "id": "wled-screen-sync",
       "name": "Ambilight Studio",
-      "version": "0.9.11",
+      "version": "0.9.13",
       "author": "KalelAlx",
       "description": "Discovers WLED controllers and syncs TV picture or TV audio to the selected controller.",
       "permissions": [
         "exec"
       ],
-      "url": "dist/wled-screen-sync-0.9.11.vplugin",
-      "sha256": "ae1218262b7dcf4657f4b4f0e96ebd1bb2a8cac8d9ea0ec6e1915961f17c88bb",
-      "size": 277950,
-      "signature": "ZpiwW6o1kDTvWHECsRpLW+zTVaXkdGSLqXXI5XMq+ti6MBVr0CB0xXhAd0j1bMQkrP3Fq+/ZlgYavSWS/mVbb7908wJnXxkDo3y2tuGlKlMXwyPLlvFNG3aHcE+wzE4KbbLBZotQdH8ZMnp4t37sfj+efMqT1HAMW1JLGOAAMKijtdD2TLAr44Y8qKfetHa1PHusnYT3V4fa/KBhgLwIUKDO+mErKUlQq5DTyf8f8jMTNSObHk3+LyS1WY9rjWCfRdQc15jKcTikQWmp3FHBQnDLhD5r4YftFtdQj1VlNYD/EC+7Ka4RX8ctx48gcX/pC4GI/h5N/nH8eYHw2rzziJJ5du2uq+1S3Ax4LOhpM3kJEQCjb9ey+rXbAuefWLQkuPiclRHJGpk13QGRjqkncSq+KhI7YOXoEr9aYd6s34BM0aFF+giFI59sw2UXMJL1hMY9IZvVAtU7ZSxJnm2lrrHmSSt9ji3Aiewqj9CAoHrfaTzEpQLEOm2BQEmD3BIB"
+      "url": "dist/wled-screen-sync-0.9.13.vplugin",
+      "sha256": "01198aa42a6c70445e57d531ab573c9a947e75da9d14362e1760f1a7b25dbf93",
+      "size": 281736,
+      "signature": "R8jHWrA66pTMdXCtYA5qvt2dTpZ5aetMtmoRSVO2hl9/mLZLc86chr7XsRlak5mbfki6PohsrUhxAHeB6G4uIyVXgME/npEbWNCa06VkHEBqZQGkzNoYpphyANi1EMGEOjPiwg6H+X26lbrrrGVdBVa9L9lMiiFu7NRo6aPe1WMvpMjKBC78kvLu3L3D9tmDN593N/Mltvp9MMDyCZ5r3qv1aCaM4ifpCqxKoA54MK4ZyArYa/lXY2E1SXvjs4f1+WavoFMJ6EOVBlqOJzh8OitmmcD2NgPdYSnjP4lEhigefk1jPru0IlV9DorFAuXYZIbBDVnkFjULb0GVR1eI5L2L/CvrD0vzYVtL9DXad+mSNVo+85iIP7XRn291s4Go2qkcpJpiQUjfSFYup7Ge3NuHm8FVroPvb5S3XKjNuIoV/DFStM48nFqr6M1ds5+FyLTU9gtDIxV48EOFcKzcueCBXvtnxz4pwI/z3gDBvwRGgcI1/QXsVDt35M3AKcuo"
     },
     {
       "id": "youtube",
