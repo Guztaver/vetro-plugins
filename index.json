@@ -304,22 +304,22 @@
     {
       "id": "youtube",
       "name": "Ad-free YouTube",
-      "version": "0.5.1",
+      "version": "0.5.2",
       "author": "andrearicci93",
       "description": "Samsung's own YouTube with ads blocked, Shorts hidden and sponsors skipped (TizenTube). Local proxy; fetches one pinned script from cdn.jsdelivr.net.",
       "permissions": [
         "exec"
       ],
-      "url": "dist/youtube-0.5.1.vplugin",
-      "sha256": "0517fe8f4cb90e204a98224bf6da59e8da87ace35f2bcf955a98eb58e33685a9",
-      "size": 251121,
+      "url": "dist/youtube-0.5.2.vplugin",
+      "sha256": "b33b5d42ce55c79ceddeed0427ff7b21e3b87632052e24ab0fa475ee8a885de2",
+      "size": 252285,
       "intercepts": [
         {
           "appId": "com.samsung.tv.cobalt-yt",
           "label": "YouTube"
         }
       ],
-      "signature": "bRqT0W5kORQHXfL5BhbXGShu4y+2NEudrpRDMuF+XnArxiVCwU2RLbDDtQ3GhOr+FfTfelpitd+O22Z89K3yA8pa/Rmsv/C0jMskNl/nuAQnIXqFAOb3RozslW+VVVsowIUnDq8M2+8/NwJGn/iCbd2jMFQfPZrTKgUWrfZb5yNVh/hsruCc0hrVB3ffffkYzn5L5XlsAflT8IJN4SItjFbf1G4eLuFR+cakBtr3m07eyo2rTYRdLUbeMPPv/Om6Zb6fkIu4Nx3xCTSf0VRVi3duH3tTw5i8YNL4Kz40zk5PpFyPkN5FkXg3v1tXN7EkS8xQGf20iGBCtimM7jYia6JGndvK+3sNByitdfMCzD2oCIrEIzyes9bvHNjaXbQze064zrsGGWrcD1uNHOFWRAlJV481uf8KtKd5v1ZndqQ5OydWlXA/ePm9MEOKNpjtmH9Q9DeNX/nxrQl562tZvQcmN4dTFjTXn21A/vKlKRZCVM4Onl0RjmxtXNfAYmgm"
+      "signature": "DBPc7jxxFwVD4plKn18n9hCggUdzAFD4Df74weKo5BG3JCSexQpxBt+qwrQnF5Bs99bZkKLkNOfDzV5aNDgdvs7HUCXcH+LT/CLcIXeNtSlO/U3sm24mauvLjz+Tg3XvfotnEw8fZzcd9db8F2udhdV0fWqVhRwIBHhh4ivSzmwAm5sm860Is5jHzEs0g0IDLKebNt6K2lNk1H0x6K3Lf+EQE95yhOTrFeBVUqObt4WZ86AC7nCfgtA72mQNNBPRE+I95e8+5yVELERg2Rx0/q75lZZCWEVf5kgik6+6xU0r65c4IBlSuN8Rq3w+vsJouqCypgtUZu/a0dtZz6eRUBHpoVHNcOpMhPe4bpik/Yau0/qFFoP3jEFlpIaecvVj+BYsnvy4bELJamsF3Sgy7D0lk4TtUZPOXBw5njtFAWRP6PWxq1+4v2Jp4O8t1Ws9gbn+heh9HV/P2UBH/tqxN/YIid60TduGTe5nShqJ8/iffl6+lC0ifQ9Vv5AfBUh3"
     }
   ]
 }
