@@ -3,8 +3,11 @@
 A universal IR remote on the TV, with the TV's own IR receiver and emitter: a library of named codes, a live log of
 everything the receiver hears (decoded with 219 IRP protocols), about 292,000 devices from four remote databases as
 virtual remotes, **your own remotes** laid out on a grid, each of them also **an app on a phone**, and sending either
-from the TV or from the Samsung smart remote's own IR LED. A Control center card "IR remote" lists the first seven
-codes; OK on a row sends that code from the TV.
+from the TV or from the Samsung smart remote's own IR LED.
+
+**Control center card "IR remote":** it shows only the codes you tick under **Card** in the code list (up to seven,
+none at first), and OK on a row sends that code from the TV's IR emitter, once. A row that is not one of your ticked
+codes does nothing.
 
 Source, tests and the tools that build the data: https://github.com/sSpeaker/vetro-ir
 
@@ -24,6 +27,11 @@ sink when pressed with a short vibration, an IR window that blinks on every send
 theme. `k` is the remote's own secret (20 hex digits, made when it is saved): without it the page and its keys answer
 403, so another web page cannot press them. Vetro refuses requests from a sandboxed page there (origin "null"), so a key
 loads `r/<id>/press.js?k=<key>&b=<button>` as a script, which carries no Origin.
+
+**The key travels in the address.** Over `http://<tv>:8099` the address, and so the key, crosses your home network in
+clear text: anyone who can see that traffic, or the phone's browser history, can press that remote's keys (only that
+remote's, and only its saved codes). Behind an HTTPS proxy (below) it is encrypted. To change a key, delete the remote
+and make it again.
 
 To put it on a phone's home screen:
 
@@ -69,7 +77,6 @@ root only.
 | Command | Why |
 | --- | --- |
 | `dotnet irtool.dll send <hz> <duty> <timings>` (in the Shard's `bin/` folder) | send a code from the TV's IR emitter (`/dev/lirc0`) |
-| `dotnet irtool.dll learn ...` | wait for the next code the TV's receiver hears |
 | `systemd-run --unit=vetro-ir-monitor --collect -p Nice=-15 ... dotnet irtool.dll monitor <folder>` | read the TV's IR receiver (`/dev/lirc1`) while the page is open; appends frames to `rx.log` in the Shard's folder and stops by itself 20 s after the page stops asking |
 | `gdbus call --system --dest org.projectx.bt_product ... service_request_product 1 <request> ...` | the TV's Bluetooth service: read the paired smart remote's address (0x1079) and connection state (0x107f), load the library's codes into the remote's universal-remote memory and press a key there (0x1071). Only when you press Remote |
 
@@ -78,20 +85,22 @@ with a 10 second timeout (8 for `gdbus`).
 
 `irtool.dll` is built from [`helpers/ir/Program.cs`](../../helpers/ir/Program.cs) (.NET SDK 8.0.100,
 `node scripts/build-ir-helper.cjs --check`) and carried in the bundle as `irtool.dll.gz.b64`. DLL SHA-256:
-`c65a79c9bf6491529e49317d52a0a60bde0f7a3ceaa10a98624133e660dec8d3`, pinned in `index.js` and checked before the DLL is
-written out. It runs as root with the TV's own `dotnet` and only opens `/dev/lirc0`, `/dev/lirc1` and the Shard's
-folder; it refuses to run anywhere but on 32-bit ARM.
+`07622a28ae1ee61ad1f6d59adde0bbcda11d6b2d371525da05f6f1db7bd787dc`, pinned in `index.js` and checked before the DLL is
+written out. It has two commands, `send` and `monitor`, runs as root with the TV's own `dotnet`, uses only libc and
+only opens `/dev/lirc0`, `/dev/lirc1` and the Shard's folder; it refuses to run anywhere but on 32-bit ARM. The smart
+remote is reached with `gdbus` above, not by the helper.
 
 ## Network
 
-HTTPS GET only; nothing about the user, the TV or the network is sent.
+HTTPS GET only, to the two hosts below and nowhere else: the Shard checks every address before it connects and does
+not follow a redirect. Nothing about the user, the TV or the network is sent.
 
 | Host | What |
 | --- | --- |
-| `raw.githubusercontent.com/sSpeaker/vetro-ir/main/data/` | the data packs, once: the Harmony model list and device types, the Xiaomi code sets and the "which devices send this code" index (about 10 MB, gzip; each SHA-256 is pinned in `data-packs.json` and checked before it is unpacked) |
+| `raw.githubusercontent.com/sSpeaker/vetro-ir/main/data/` | the data packs, only when you press **Download** on the page (about 10 MB, gzip; each SHA-256 is pinned in `data-packs.json` and checked before it is unpacked). See [Data packs](#data-packs) |
 | `raw.githubusercontent.com` (`pickysysadmin/logitech-harmony-ir-archive`, `Lucaslhm/Flipper-IRDB`, `probonopd/irdb`) | a database's lists and a remote, when you open them |
-| `api.github.com` | the file lists of Flipper-IRDB and irdb |
-| an IR sniffer on your network (optional) | if you enter its address on the page, its log is read while the page is open |
+| `api.github.com` | the file list of Flipper-IRDB |
+| an IR sniffer on your network (optional, plain http) | if you enter its address on the page, its log is read while the page is open |
 
 ## Data it keeps
 
@@ -100,16 +109,30 @@ HTTPS GET only; nothing about the user, the TV or the network is sent.
 - `.data-ir` beside the Shard folder (kept across updates, about 100 MB with the data packs): the data packs,
   downloaded lists and remotes, and `rx.log` while the receiver runs.
 
-## Databases
+## Data packs
 
-Logitech Harmony IR archive (CC0 by its author; the data came from Logitech's servers), Flipper-IRDB (CC0),
-irdb (Contains/accesses irdb by Simon Peter and contributors, used under permission. For licensing details and for
-information on how to contribute to the database, see https://github.com/probonopd/irdb) and the Xiaomi Mi Remote
-database as decrypted by [ysard/mi_remote_database](https://github.com/ysard/mi_remote_database).
+The model search without a brand, the Harmony categories, the Xiaomi codes and Find on a log row need four files built
+off the TV: the Harmony model list and device types, the Xiaomi code sets and the "which devices send this code" index.
+They are data, not code. The page offers **Download** (about 10 MB); nothing is fetched before you press it. Each file's
+SHA-256 is pinned in `data-packs.json` of this Shard version, checked before anything is unpacked, and a new version
+downloads only the files that changed.
+
+**They are hosted in the author's repository, [sSpeaker/vetro-ir](https://github.com/sSpeaker/vetro-ir) (`data/`).**
+If that repository or file is gone, Download fails and says so; everything else keeps working: the code library, the
+log, sending and receiving, My remotes, the phone pages, the smart remote and browsing Flipper-IRDB and irdb.
+
+## Databases and their terms
+
+| Database | What the Shard uses | Terms |
+| --- | --- | --- |
+| [Flipper-IRDB](https://github.com/Lucaslhm/Flipper-IRDB) | its files, downloaded from GitHub when you open a remote; the code index holds only file paths and decoded codes | CC0 for contributions from its dedication on; the files themselves are not redistributed here |
+| [irdb](https://github.com/probonopd/irdb) | its CSV files, downloaded from GitHub when you open one; the code index holds only file paths and decoded codes | Contains/accesses irdb by Simon Peter and contributors, used under permission. For licensing details and for information on how to contribute to the database, see https://github.com/probonopd/irdb. Its maintainer was told before use, as its terms ask, and welcomed it ([probonopd/irdb#268](https://github.com/probonopd/irdb/issues/268)) |
+| [Logitech Harmony IR archive](https://github.com/pickysysadmin/logitech-harmony-ir-archive) | devices downloaded from GitHub when you open one; the data packs hold derived lists (device id, type, brand, model) and the decoded codes of its code sets | the archive's author dedicated it to the public domain (CC0). The data itself was captured from Logitech's Harmony service; Logitech gave no licence for it |
+| Xiaomi Mi Remote database, from [ysard/mi_remote_database](https://github.com/ysard/mi_remote_database) | the decrypted timings of its code sets, in a data pack | the codes are Xiaomi's; ysard's tool that decrypted them is AGPL-3.0, and Xiaomi gave no licence. They are published for interoperability, and the pack is removed if Xiaomi asks |
 
 ## Tested
 
-Samsung S93 (Tizen 9, firmware T-PTMCDEUC-2220.4), Vetro 0.7.5, its SolarCell remote (firmware E1371440):
+Samsung S93 (Tizen 9, firmware T-PTMCDEUC-2220.4), Vetro 0.7.5 and 0.7.6, its SolarCell remote (firmware E1371440):
 
 - sent from the TV and read back by the TV's receiver: NEC1, Sony12, RC5, RC6, JVC, Samsung36, Denon, Sharp,
   Mitsubishi; an IRremoteESP8266 sniffer decoded the TV's NEC, Samsung, LG, JVC, Panasonic and Sony codes the same;
