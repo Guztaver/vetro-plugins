@@ -119,6 +119,20 @@
       "signature": "RFqnubC8HUq2GdBFGIlr8JdmbFkoQouXzo+1XRw38BT7nWCFuV8vLbtMqkwfW76wXkSBNfLk2WurJ1IStithcZCejs0jmRyMYTF7hOKG9DRdYg6iSiYgGE4IIQXoSHIq9UsQZDhhSOmY7rcbAi0VpclKui6TKEJXTWwJViJ/kLpJWX2zj4iKtTiM0m9G9QSciWcO6/Hin9qnGF4yZdyjvVjY1k68tUML0qadD1YFFtX0ELDk0tfjm0+ziQTOJiIgTJUkvvzQiEV04SFbbjeALmtT7nDqvSjyXENgViz2jG7e39ou4dM2vTXrpDs+X9It0afB5sBWqw+aVWLQ53eVguhbFm+uvuLi6MH73fImTlhA9ueMXtb550jKCR1daOycMuRtgOXBt7bHmlan2GoYvqy2bQHQfzDzAmhWK0o5H5DvgsPTLE9/Z8eQHVoaIGTTsCCAFAWVtqbJE3lHUkPcMlMUF9eLYYINuaVIrqUk4FoUkMOKhRHW0aOGLOLqWcEM"
     },
     {
+      "id": "homekit-tv-remote",
+      "name": "HomeKit TV Remote",
+      "version": "0.2.2",
+      "author": "DevrajGajurel",
+      "description": "Local Apple Home TV remote with Samsung Home, volume, mute, input selection and power off.",
+      "permissions": [
+        "exec"
+      ],
+      "url": "dist/homekit-tv-remote-0.2.2.vplugin",
+      "sha256": "335a1b68d1911a7f2626e9ce9879d1c2d7e108f4696b07aa8ba5c8ce86444315",
+      "size": 16890,
+      "signature": "AMtIdrosW9w6jyZZ79XEpsKqnD3Jv6tMqVhauqt3OMS8K3gec5BavfnAJp7shozXTIjfkE5cjLUEXke6glOgMOVZRXj+Nnpuc+qHiBJ4PczC1VX2ACjfX7WFUsMJAsmTGfJ1PCW4AyqTQVYwlyceM8AG27hQYSJZBr8OUGRiB46LtnhqHE1IRcc2uF9B9vthLfS6O+RnnzexSLoLfDJyfOWPWkga8S7oGbd0/4N5G5zB1oA/QpMgBi6YNY4eNynGK3bkVo20ow2mxlpAZZ2EQb4iu4azBES7twIpvBPeqLS6lqZ6voJBDn/HwHbl3Ka5PkYXqDCtdNwuFQhAtlF4oz72skZWPEwnSIGHZAQPCkTkBV48QrjCsFIhiV2Zsrm/0nrALaiPBC7Am0nJeqJtZ+a2L96oWRF0vJD26K2KtH4zU+y8K3lDRWvfxlQPG/WuwnnXYTrFkZRnb3q6qNybAVjJJ1RoPxhAUyNrUZfK3KWV81Blu2I7L7RjzzSZa6uU"
+    },
+    {
       "id": "keyboard",
       "name": "Keyboard & Remote",
       "version": "1.2.0",
