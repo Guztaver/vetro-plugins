@@ -26,7 +26,7 @@ with a 10 second timeout (8 for `gdbus`).
 
 `irtool.dll` is built from [`helpers/ir/Program.cs`](../../helpers/ir/Program.cs) (.NET SDK 8.0.100,
 `node scripts/build-ir-helper.cjs --check`) and carried in the bundle as `irtool.dll.gz.b64`. DLL SHA-256:
-`32f2c5210568d4b8878431f0aa953b13c097261b870c563975e0f53208d8c76b`, pinned in `index.js` and checked before the DLL is
+`c65a79c9bf6491529e49317d52a0a60bde0f7a3ceaa10a98624133e660dec8d3`, pinned in `index.js` and checked before the DLL is
 written out. It runs as root with the TV's own `dotnet` and only opens `/dev/lirc0`, `/dev/lirc1` and the Shard's
 folder; it refuses to run anywhere but on 32-bit ARM.
 
