@@ -2,10 +2,62 @@
 
 A universal IR remote on the TV, with the TV's own IR receiver and emitter: a library of named codes, a live log of
 everything the receiver hears (decoded with 219 IRP protocols), about 292,000 devices from four remote databases as
-virtual remotes, and sending either from the TV or from the Samsung smart remote's own IR LED. A Control center card
-"IR remote" lists the first seven codes; OK on a row sends that code from the TV.
+virtual remotes, **your own remotes** laid out on a grid, each of them also **an app on a phone**, and sending either
+from the TV or from the Samsung smart remote's own IR LED. A Control center card "IR remote" lists the first seven
+codes; OK on a row sends that code from the TV.
 
 Source, tests and the tools that build the data: https://github.com/sSpeaker/vetro-ir
+
+## My remotes
+
+Remotes made from the saved codes, on the Shard's page: New, then Edit. Each button is placed on its own on a grid of 2
+to 8 columns: click an empty cell to add one, drag it to move it, drag its corner to resize it (up to the full width and
+6 rows high). Every move snaps to the grid, and a button never overlaps another. A button has its own code, label or
+symbol (drawn as an icon, the same on every phone), shape (rounded, square, round, pill) and colour, and sends from the
+TV or from the smart remote. "Add all saved codes" fills the free cells. Up to 20 remotes of 150 buttons.
+
+## A remote as an app on a phone
+
+Every remote also has its own page, shown under it in Edit:
+`http://<tv>:8099/plugins/ir/api/r/<id>?k=<key>`. It is drawn like a physical remote: a rounded body, raised keys that
+sink when pressed with a short vibration, an IR window that blinks on every send, and an OLED black page in the dark
+theme. `k` is the remote's own secret (20 hex digits, made when it is saved): without it the page and its keys answer
+403, so another web page cannot press them. Vetro refuses requests from a sandboxed page there (origin "null"), so a key
+loads `r/<id>/press.js?k=<key>&b=<button>` as a script, which carries no Origin.
+
+To put it on a phone's home screen:
+
+- **iPhone / iPad (Safari):** Share, then Add to Home Screen. It opens full screen with its own icon, over plain
+  `http://<tv>:8099` too.
+- **Android (Chrome):** Menu, then Add to Home screen. Over `http://<tv>:8099` this is a shortcut that opens in the
+  browser. To install it as an app (full screen, no address bar) Chrome needs:
+  1. **HTTPS**: a reverse proxy with a certificate in front of the TV, for example `https://vetro.example.home`;
+  2. that proxy sends Vetro what it accepts: `Host: <tv ip>:8099`, and the browser's own `Origin` rewritten to
+     `http://<tv ip>:8099` (Vetro refuses other hosts and origins);
+  3. Vetro's sandbox removed for these pages only: `proxy_hide_header Content-Security-Policy` on
+     `/plugins/ir/api/r/`, so Chrome can read the page's manifest. Every other Shard page keeps the sandbox.
+
+  Then Menu, Install app. The phone has to reach the proxy's name (home Wi-Fi and its DNS).
+
+An nginx example (tested with Nginx Proxy Manager):
+
+```nginx
+set $vetro_origin $http_origin;
+if ($http_origin = "https://vetro.example.home") { set $vetro_origin "http://192.168.1.50:8099"; }
+location / {
+  proxy_pass http://192.168.1.50:8099;
+  proxy_http_version 1.1;
+  proxy_set_header Host 192.168.1.50:8099;
+  proxy_set_header Origin $vetro_origin;
+  proxy_set_header Upgrade $http_upgrade;
+  proxy_set_header Connection $http_connection;
+}
+location ^~ /plugins/ir/api/r/ {
+  proxy_pass http://192.168.1.50:8099;
+  proxy_set_header Host 192.168.1.50:8099;
+  proxy_hide_header Content-Security-Policy;
+}
+```
 
 ## Permissions
 
@@ -43,7 +95,8 @@ HTTPS GET only; nothing about the user, the TV or the network is sent.
 
 ## Data it keeps
 
-- `ctx.config`: the code library, the optional sniffer address and which code sets are loaded into the smart remote.
+- `ctx.config`: the code library, My remotes (layout, labels, the code of each button, each remote's secret key), the
+  optional sniffer address and which code sets are loaded into the smart remote.
 - `.data-ir` beside the Shard folder (kept across updates, about 100 MB with the data packs): the data packs,
   downloaded lists and remotes, and `rx.log` while the receiver runs.
 
@@ -63,6 +116,11 @@ Samsung S93 (Tizen 9, firmware T-PTMCDEUC-2220.4), Vetro 0.7.5, its SolarCell re
 - a soundbar remote (Samsung36) received, also with the screen off;
 - sent from the smart remote's IR LED (codes loaded over Bluetooth): a Samsung36 and an NEC code, read back by the
   TV's receiver;
-- data packs downloaded and checked; database browsing, model search and Find on a log row in the dashboard.
+- data packs downloaded and checked; database browsing, model search and Find on a log row in the dashboard;
+- My remotes: a remote laid out, moved, resized and used in the dashboard; its phone page at 390 px in dark and light
+  theme, keys sent from the TV and from the smart remote; on an Android phone over `http://`; installable over HTTPS
+  behind Nginx Proxy Manager (Chrome reports no installability errors);
+- again on Vetro 0.7.6 (send and echo, receiver, data packs, databases, Find, the smart remote's state, phone pages, the
+  page in the dashboard).
 
 Not tried: other TV models or remotes. The Control center card was not checked on the TV.
