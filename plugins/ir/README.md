@@ -88,7 +88,7 @@ HTTPS GET only; nothing about the user, the TV or the network is sent.
 
 | Host | What |
 | --- | --- |
-| `raw.githubusercontent.com/sSpeaker/vetro-ir/main/data/` | the data packs, once: the Harmony model list, the Xiaomi code sets and the "which devices send this code" index (about 10 MB, gzip; each SHA-256 is pinned in `data-packs.json` and checked before it is unpacked) |
+| `raw.githubusercontent.com/sSpeaker/vetro-ir/main/data/` | the data packs, once: the Harmony model list and device types, the Xiaomi code sets and the "which devices send this code" index (about 10 MB, gzip; each SHA-256 is pinned in `data-packs.json` and checked before it is unpacked) |
 | `raw.githubusercontent.com` (`pickysysadmin/logitech-harmony-ir-archive`, `Lucaslhm/Flipper-IRDB`, `probonopd/irdb`) | a database's lists and a remote, when you open them |
 | `api.github.com` | the file lists of Flipper-IRDB and irdb |
 | an IR sniffer on your network (optional) | if you enter its address on the page, its log is read while the page is open |
