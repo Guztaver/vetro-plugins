@@ -34,6 +34,20 @@
       "signature": "K5JqvDsAcZQqmU0dhE5Es1GAjCxBCMH2I0e40h13BP8ucC0Y4CyprjSIfmI/6yyBugGwTWFTsCOVTifB1la2W8cW8wbCXbhy32FpkuH2NH/L5CpsCX+caal1p8RlIqMMdICOxXu+aEom5386Ogc+MYORt0xrVRsaAuaozspxiyTri35OE1bA0P5i6fX0gqhgFB++5yCunFA1S0pbCQvHj+m91a9XG2bRUo1WQqiiUiv20ZVbfIbdFM23kLl91MbFjzRkS8D7zWEeyR92i42UHJ6F0vySHNYRKTp+v9zzDv1GLuSs01kgQDLlKPKvGYIf7hbetYzO0OBf59tvfuAZ/8lvbQAQdhG6eprzGPwtCYF/zZ8l5+6x1sxQCT7mw582/jv0PMLLxgWu6lRywzRNK6ThyXtTcznu8NYMTpsqYzXHJMa4XanOz6G1JCgiabnXbT87nwtjFWWe+cu9no1MB2+QSPAiIOVMn42htcNIoKxpVLRa2bmwZNs9wemh1J2M"
     },
     {
+      "id": "arn0",
+      "name": "Arn0+",
+      "version": "0.1.2",
+      "author": "dx616b",
+      "description": "Turns the TV panel off when Arn0+ asks, using Vetro's root agent and Samsung's display service. No network access.",
+      "permissions": [
+        "exec"
+      ],
+      "url": "dist/arn0-0.1.2.vplugin",
+      "sha256": "06c8cafe228ab550f34a10d75819692548bd53d8bfb4bc4df74a9f44b08f0085",
+      "size": 5440,
+      "signature": "NIUZWxzHeBQkSaG36n2iBZau5HRFDOXL0p2DNX9BRcVquFkDN72RS0qMJvNcm5gFy8cEwCgpKLsdYam2ugY0DsJUZDj/tqcDxty34Z0kG6Fghfd9dUxpXJfl1ohRgKMZ82mrdSgzYhWPGM/4PMecxAmflmG5YUUGO5r4NxycxSo9R7ybp6vbqP6eB9uqIfk5b++t2wUkFWLFzz2o7ON7LdfP+c/q9CQggTz9bq11BWXcgQlwvXH+6YlrIzhwsrlnTnpnuX0oxnpXAbIRL9kEIzuY5DTyFbqn9+YT+6nGUFtPxMnw2PMuePrz/5GBk6TNdnkmD1eNNvLIonSMOVcDLPjxxLCZbxSi06dUk18tGtTqb2HX/HUYaSc9EsZe/wCapSXIY5VVZnUkim3TmxTgrDs8mgh/appip/ZumZY/ISak6ssRahO5O3cj0tVs6bJnRUSBk187rEyCXyobpgmRAzSJA8WoWr0GsD4pyx93qba7rFNe3xiByZabFNNk5vfU"
+    },
+    {
       "id": "art-sql",
       "name": "Art SQL API",
       "version": "0.1.2",
