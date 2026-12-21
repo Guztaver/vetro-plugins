@@ -147,16 +147,16 @@
     {
       "id": "homekit-tv-remote",
       "name": "HomeKit TV Remote",
-      "version": "0.2.2",
+      "version": "0.2.4",
       "author": "DevrajGajurel",
       "description": "Local Apple Home TV remote with Samsung Home, volume, mute, input selection and power off.",
       "permissions": [
         "exec"
       ],
-      "url": "dist/homekit-tv-remote-0.2.2.vplugin",
-      "sha256": "335a1b68d1911a7f2626e9ce9879d1c2d7e108f4696b07aa8ba5c8ce86444315",
-      "size": 16890,
-      "signature": "AMtIdrosW9w6jyZZ79XEpsKqnD3Jv6tMqVhauqt3OMS8K3gec5BavfnAJp7shozXTIjfkE5cjLUEXke6glOgMOVZRXj+Nnpuc+qHiBJ4PczC1VX2ACjfX7WFUsMJAsmTGfJ1PCW4AyqTQVYwlyceM8AG27hQYSJZBr8OUGRiB46LtnhqHE1IRcc2uF9B9vthLfS6O+RnnzexSLoLfDJyfOWPWkga8S7oGbd0/4N5G5zB1oA/QpMgBi6YNY4eNynGK3bkVo20ow2mxlpAZZ2EQb4iu4azBES7twIpvBPeqLS6lqZ6voJBDn/HwHbl3Ka5PkYXqDCtdNwuFQhAtlF4oz72skZWPEwnSIGHZAQPCkTkBV48QrjCsFIhiV2Zsrm/0nrALaiPBC7Am0nJeqJtZ+a2L96oWRF0vJD26K2KtH4zU+y8K3lDRWvfxlQPG/WuwnnXYTrFkZRnb3q6qNybAVjJJ1RoPxhAUyNrUZfK3KWV81Blu2I7L7RjzzSZa6uU"
+      "url": "dist/homekit-tv-remote-0.2.4.vplugin",
+      "sha256": "58e0cf5a597e042867be126dc23ed307efd7074dbb231574f9dbf277a6c02832",
+      "size": 23292,
+      "signature": "hjdqKXFqKKa0nWqRhTF1GqbCosY1uV7oR7EaEGvW/tgynbwcMbX4MSonKseD9ajoGR3TfYTz/MoWajhwL4sKSBMRR0O3XR6JIhtvfym9HdKBpQBOK0K9OP4t4q1kuW40CTZmknj29blfbB/h3CpjlmjG5pQUZpJunu+hBKZvMIhzb2Nb2ugekp/tPWuGeK2nQv0/Cj0uQ/OMA1xO72X8QECNsOOWDJUuWkRNOZrKEt0m6KQH2xhYvlzyQ1mlxOy98EW+U7MR9tx9791z1xCkg9j1yWk7fJQhTS1/Q/1wKsgYbPDdmZaOvA+pYQMNBWamLeC99iomvxWTxJShIyo1KI7ICmugcrDDveNW2sV5/R4pGLt7/Xse1nBNMjR/F2w5CGXN2jKVXLDzcIRqr47/1vHxA584EvJz+l1eYcebJMk6VgsBd8BC8264WuEd69RhbGwDZ32nWBmXYsTaczzCNJiBuLKVS4H42Cw2WrrJzO0BJ7bOM+A2OqjQK//4Sr9y"
     },
     {
       "id": "ir",
