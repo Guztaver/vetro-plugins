@@ -222,16 +222,16 @@
     {
       "id": "notification-center",
       "name": "Notification Center",
-      "version": "0.26.2",
+      "version": "0.37.5",
       "author": "mclaudiopt",
-      "description": "Notification hub: native TV banners and full-screen cards from LAN devices, with sounds. Runs one fixed command; fetches an image only if sent.",
+      "description": "Banners, bars and scenes from LAN devices. Opens any rtsp/http(s) video or image address a sender gives. Fixed commands only.",
       "permissions": [
         "exec"
       ],
-      "url": "dist/notification-center-0.26.2.vplugin",
-      "sha256": "ad68680acc36a9469d34db3c523015e47095769a2311c0e6377718c00a581254",
-      "size": 458868,
-      "signature": "bi34orV7T3rvSlL6pqxNy+ar4o+3HiLu+fYctxwbL8oiG6YKyc7o+cETsRQjxhRevxo8l2eUxo7J2rQrRrKwgWo0lYoqYZFINrWjcxL3Ws0c28dUZZcSFaV/ewtrRLho9hzQrfa5LThZEpOXtQG29KPPn0w6XgfWol81RNcsoBvM8J3fE2mureA3Q1YkYZl+u25Yr/jmpZSb6PyEhZSkHE9KItw5k3L2XhVDQLhvIx6BKNYtXC2ylOvOzhVkiHODpcB26lca36J8tSTVf2+o/OI6mtpzfSS3NGw1Kb0ctammwPqXjMF7oXLBnGrKk2J0H3LBzEdLpcZCsAV7c98ezOt32WVux8VBFFpYoDypaUGfIAWl1gtH6MyyeRrsIVa16SVjVQfCxTnNctQfksv5GAEwLxMZeWyZbbgoNSgpy0ZVQvEnaUwEYuUFEzlbuSCjBEb1hW9/Sqp8rOVcfmtpEyD8l5+f46uPEkRj4NPGQz/cx/pqfAmeDfuzJIFEy4tO"
+      "url": "dist/notification-center-0.37.5.vplugin",
+      "sha256": "7401db9f99cb9796adb59cf8fff8c814fe3173dc5686e225c28f02f0347980dc",
+      "size": 494396,
+      "signature": "IlxA51v6xJGNQJT5b5VMa3fqQ8hrZ6v0a/tAHXkOjCQ6+oK/ClnKzq50td4lsC8nvUBMOUP4yrUvYVwqMCFwNCtWytF37K+7CeJbkxtcNeV4vExBPQVHSvFXYM7AlAGvAc+16QUOTQfkp5yPVCvgnEoGq5VR/MHJ/Z/1rp+ufwBViQlQ3Z+edrRfLVS/B2W1WCQ7BKTprYzLXA3W1WJXN4limGFbqFPa/5qCUh/tJDG6QQVaEJfHMOxIpK22XpoGN9qxMGU+Hgz6GSOWc3ANaZ74MnbHW2mYXaQSgRq4VA2WCwRU5LbnJthOigqBBnB6OwA+KLPnrMMuKaJBAt5WtbVH+W5YdXWtv5u/JHA3NLB+q1YviSopw4PO7+59P/bruo0zHGaunlPWlMBbm/MfH0iinOtaGcWNOJCM2weHYaiTDEJIEVDqgZY48OhLDAUYPFQxL88xFbEBUfb3QMNn2iRVp26ofpLNoqplH8C72zuGrv8+6ZM1i5QVY6E0DLpk"
     },
     {
       "id": "prometheus",
