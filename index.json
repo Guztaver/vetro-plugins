@@ -104,6 +104,18 @@
       "signature": "C8w4SGFZFC+LJpKuabx9+GJpzIxVaOuQWT1sihtqE9o0Ec6g0GyG3JIE7v5TiaCsmO/MkoCbsI2/LCTIwUj5yuL7U9R4tUE7CCFTxWJ8H6drSKYvJhMGKIABq8tAHUnvuYvA5VJ496evhJ8cHtAj6wnjdYVNSkCemVzJi7ANXDHBW8q/zL6VSE4uMMA7szz5qnw18jkfg0hLCSbF+s3mFR3TzJE1U1qqe6TqAj4YmLCINy5SLLo+aL66xtliC8ZigZNSJMlHjpd8Tv35xJeTo2rcHGV1E0CjMw7xMXIpAsxc+gmkU6Y8ZlBEvKB/wMGPBroGZ8NCkcQ0LoiMxrxK0kOjFHPHdDjkb+C770D/GLB/XAkLqaKme/EH7xn9PKJ0J3D7iu8W0LJ90s7MmOcYgahBMqlAd974ejUvTOodOUxm9GnjoDA3zNTBu0TRx6XWQWoRhVc6yCawVs/gDcOkbGOiLCY8wdOymy64Xl0Bn34c6ov7yjAnMpl+sEOAQCio"
     },
     {
+      "id": "epg-alerts",
+      "name": "EPG alerts",
+      "version": "0.5.15",
+      "author": "mclaudiopt",
+      "description": "TV guide reminders on Samsung TVs: pick programmes from an XMLTV guide and get a notice through Notification Center before they start.",
+      "permissions": [],
+      "url": "dist/epg-alerts-0.5.15.vplugin",
+      "sha256": "7193cb1f464833d8377515ba42dd8418caf34c85315e8d72d97d06d610899c94",
+      "size": 173930,
+      "signature": "B/2qRomfqaUXUoRS+njcClujiJCGlZgI6OqUd4AL7HSU8bIcEw0lrNmRkZmd/BjB88VTzGJ+8RvrCIjQCwyoJlD1oDHT/cG20atKXl3iXhgN2DXWEMBjuj9Ss3vMBJPEFLz4SoLVVvu5fMJRvKcD+uxnVtbFNI50/Zf+9P6Ka9EQjdcHT7qp4+VIMEo0LUxDhb6kybZFqkdO4A5UzH+TosYAXP6rn+sDxKFaLMuDC96PpKhdfKE4MK5jg115Rps0gSHGYVNsZXGT+uB/o2OMo3kjMnlMGAkoJZsU8Z/+TTR1Qeonaj7BUUJuhP/xSvO51Sx4ixswiUydxRfoIkJI/OL+aqvWQPK45q6tWBtKP+TIO4NKo3mwGWUs4Ehzm3HbSYOYgSv531giT8aNuyicRmVCre/bI+8bOPepj9MnrmeprLK5T4FeoegfceimXQTQ7kyEhBr/Q48lNPnDdPGqx+pYCdDXKZnAvc6kDT7z2mpwHXTApF2GIoYI8HUCG+lu"
+    },
+    {
       "id": "home-assistant",
       "name": "Home Assistant",
       "version": "0.1.1",
