@@ -195,17 +195,17 @@
     {
       "id": "news-alerts",
       "name": "News",
-      "version": "1.0.0",
+      "version": "1.0.54",
       "author": "mclaudiopt",
       "description": "News, weather and civil-protection (IPMA/ANEPC/Fogos.pt) alerts as banners and scenes on Samsung TVs via the Notification Center.",
       "permissions": [],
-      "url": "dist/news-alerts-1.0.0.vplugin",
-      "sha256": "f33ae2be8b3b701849daec5ad0605d192ea4e8f1366253c06c9d2dd30ae1b16f",
-      "size": 352988,
+      "url": "dist/news-alerts-1.0.54.vplugin",
+      "sha256": "8534aaa1c75adc0d70b40c9d7b3b743522d3740330b1f0b57d5e5b8dca57767e",
+      "size": 461055,
       "controlCenter": {
         "label": "News"
       },
-      "signature": "NRDqnyUFy9i9MoZy5LjMu3EiLEAsfgjX+q9sV0XGBk41qP5bwYIG/qtJtzuVkZ04tE2IfD/rAtnOS8zcLr/Ts26tm1MuZuQzKGhp5GYa4K+vcLbtjd9eePa1GGCNMjKhm2HWwDnz3qJTrwK/sD/D4MWXztBxAEsqxhE7yJ/heJEbufXSddua3u9Hcp8avuZQCpBKnlSXW+ZhMp9iO4hZ28pwl1VCSXkpguNehay3CE/y2Fi51I/yR1kIZPEUtGLCRdBX7rnMRTnOf+/lWQ4SifCVfTte2kWx+x5YIQGte+u5w+8w62Hxv129T9KEE6gsd3uyo5IjSZlb9kjNTXApfSrqoWXPqLzRl2FyTaBgGhZJRQQT3AscZdLdD2AlNKnaKsQELIeVsoJG9FieHjd+Oa2ikoJJaDEZbpqUc4ho7fg+wC9xTJ+90r+MhjzMFvhhQQjolWR9aEde/aFKHNOhlE31kujlYf+/D5Et1LgD+lAohOy6aS7KmVhm4e9ZRPUv"
+      "signature": "Hl7zSz5RBSNyJAuP+3IxopDQSIdXlP1uhWJBFczCQTUTr35Zt7zZ6ToikrhF/US3LKLlZWyboJ9vpVGX/yyLrRbRmKGxZdR1VE41RKb+c8ZMxjhLO9LFvTTWSwjzheT1UYZU2vn6QREsclB0UYf1SYF8asdjZbIRhSYdYRculqYkKl6FhBKnIkkDtry85WozpHv1IOed/gx/GxrQ/NgHPN5Fn+t86vMLw/k1BfgqMMExwVv9xA8jd/a0TtdNnNMh9r8dZqBqZssW9+hJJWjzPS5u9pyXo6tkx5V1PzUpaTBORuBvyzbyFkYRyr8BMJu+/LU3CjdmqcvqJGiwXyus1ErQQriOwuc22VaDPVnx9rDJ6Xp84uEX4uLUSGBRh1qTj9pdu42CingvHvLz4pInFEuGCQxhb/T0qpeWxfIZJgxHeJlDVoZ7I3XrcsHy4g+DtHDN/hyO4W0qABC/r51YVCSLLppDtccNKoeaOQAru7krghqu+HvVgdizrYTibAJh"
     },
     {
       "id": "notification-center",
