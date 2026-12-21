@@ -10,12 +10,15 @@ dashboard shows under **Vetro Shards → Load plugin catalog**, the source of ev
 | --- | --- | --- | --- |
 | [`anynet`](plugins/anynet) | A **Control center card** with the TV's inputs: HDMI-CEC devices from its Anynet+ list (also behind a soundbar or switch) and plain HDMI ports; a page with an HDMI-CEC log and frame sender | `exec` | sSpeaker |
 | [`arc-fix`](plugins/arc-fix) | Resets an older HDMI ARC receiver (such as the Yamaha RX-V375) that goes silent when a movie switches from PCM to Dolby | `exec` | thalesv6 |
+| [`arn0`](plugins/arn0) | Turns the TV panel off when the Arn0+ app asks, through Vetro's root agent and Samsung's display service; no network access | `exec` | dx616b |
+| [`art-mode-tweaks`](plugins/art-mode-tweaks) | Art Mode extras: hide the date or info card on personal photos (patches the Art app, with a backup and Restore), set the slideshow interval, keep the Vetro launcher off Art Mode | `exec` | RobinFrcd |
 | [`art-sql`](plugins/art-sql) | Read-only SQL API (Datasette-style JSON) over the Art app's database, for other apps on your network | `exec` | bertrandom |
 | [`bedtime`](plugins/bedtime) | Turn the TV off at set times or after a sleep timer, or open an app on a schedule | `exec` | piecifra |
 | [`channels`](plugins/channels) | Browse and switch satellite and IP channels with frequency search and channel management | `exec` | abdoghanem2011 |
 | [`eightbitdo-guide`](plugins/eightbitdo-guide) | Open Vetro with Guide on the Bluetooth 8BitDo Ultimate 2 Wireless; forward other buttons and axes | `exec` | augusto1024 |
 | [`epg-alerts`](plugins/epg-alerts) | TV guide reminders: pick programmes from an XMLTV guide and get a notice through Notification Center before they start | none | mclaudiopt |
 | [`home-assistant`](plugins/home-assistant) | A **Control center card** (Vetro 0.7.0): switch Home Assistant lights, switches, scenes and scripts from the TV's remote. The example Shard for the card API | none | andrearicci93 |
+| [`homekit-tv-remote`](plugins/homekit-tv-remote) | A local Apple Home TV remote: Samsung Home, volume, mute, input selection and power off, with the TV's real power state; pair it with the QR code on the dashboard | `exec` | DevrajGajurel |
 | [`ir`](plugins/ir) | **Universal IR remote** with the TV's own IR receiver and emitter: code library, live IR log decoded with 219 IRP protocols, 292,000 devices from four databases (Harmony, Flipper-IRDB, irdb, Xiaomi) as virtual remotes, model search and Find by code; **your own remotes** on a grid, each also an app on a phone; sends from the TV or from the Samsung smart remote's IR LED; a **Control center card** | `exec` | sSpeaker |
 | [`lumen`](plugins/lumen) | A Home screen for the Home key in the style of Glasshouse: clock, weather (Open-Meteo or Home Assistant), Home Assistant values and cards, apps and inputs over a wallpaper for each time of day. Needs its small TV app | `exec` | itsjustdeepred |
 | [`match-alerts`](plugins/match-alerts) | **Desporto** — football (ESPN / API-Football): goals, cards, substitutions and the next-fixture warning as banners and scenes through Notification Center, with a **Control center card**. News, weather and civil protection moved out; other sports removed | none | mclaudiopt |
@@ -30,6 +33,8 @@ dashboard shows under **Vetro Shards → Load plugin catalog**, the source of ev
 | [`tv-uptime`](plugins/tv-uptime) | How long the TV has been on | `exec` | andrearicci93 |
 | [`usb-ethernet`](plugins/usb-ethernet) | A USB Ethernet adapter (Realtek RTL8152/8153/8156 and branded ones) as the TV's wired connection after every restart; a page makes a report to widen support | `exec` | andrearicci93 |
 | [`vpn`](plugins/vpn) | WireGuard VPN on the TV: NordVPN or your own configs (any provider or server); kill switch, split tunnel | `exec` | piecifra |
+| [`wled-screen-sync`](plugins/wled-screen-sync) | **Ambilight Studio**: lights a WLED strip from the TV picture; discovers controllers with mDNS, optional Home Assistant link | `exec` | KalelAlx |
+| [`xinput-pads`](plugins/xinput-pads) | Teaches the TV's Xbox driver (`xpad`) the XInput-mode controllers it does not know, such as GameSir receivers, after every restart | `exec` | mlopezsegura |
 | [`youtube`](plugins/youtube) | **Ad-free YouTube**: Samsung's own YouTube with ads blocked, Shorts hidden and sponsors skipped (TizenTube + SponsorBlock), nothing installed on the TV | `exec` | andrearicci93 |
 
 A Shard can also add **one card to the launcher's Control center** (`controlCenter` in the manifest, used by `home-assistant`; needs Vetro 0.7.0): a short list of rows
