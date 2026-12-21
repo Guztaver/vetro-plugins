@@ -48,6 +48,20 @@
       "signature": "NIUZWxzHeBQkSaG36n2iBZau5HRFDOXL0p2DNX9BRcVquFkDN72RS0qMJvNcm5gFy8cEwCgpKLsdYam2ugY0DsJUZDj/tqcDxty34Z0kG6Fghfd9dUxpXJfl1ohRgKMZ82mrdSgzYhWPGM/4PMecxAmflmG5YUUGO5r4NxycxSo9R7ybp6vbqP6eB9uqIfk5b++t2wUkFWLFzz2o7ON7LdfP+c/q9CQggTz9bq11BWXcgQlwvXH+6YlrIzhwsrlnTnpnuX0oxnpXAbIRL9kEIzuY5DTyFbqn9+YT+6nGUFtPxMnw2PMuePrz/5GBk6TNdnkmD1eNNvLIonSMOVcDLPjxxLCZbxSi06dUk18tGtTqb2HX/HUYaSc9EsZe/wCapSXIY5VVZnUkim3TmxTgrDs8mgh/appip/ZumZY/ISak6ssRahO5O3cj0tVs6bJnRUSBk187rEyCXyobpgmRAzSJA8WoWr0GsD4pyx93qba7rFNe3xiByZabFNNk5vfU"
     },
     {
+      "id": "art-mode-tweaks",
+      "name": "Art mode tweaks",
+      "version": "1.0.0",
+      "author": "RobinFrcd",
+      "description": "Hides the date or info card on personal photos in Art Mode (patches Art App), sets the slideshow interval, keeps the Vetro launcher off Art Mode. Root.",
+      "permissions": [
+        "exec"
+      ],
+      "url": "dist/art-mode-tweaks-1.0.0.vplugin",
+      "sha256": "ffd8299b8730821b55eff925d02cc9de880399ac8f6dc9e6d1bf0c9532170061",
+      "size": 85134,
+      "signature": "ZN0o1244iU9ZQgDm5RoMz1zKDDw5hf7LeCi35nviezbp34yg43Z+6UDx1V8Lc59bDDL9loZKTAMGg1NLq5iexNILN/czQ0TNQAEJpRsv/yy8fApWH8I1cLZbDhMWH58Gp4kZXga9fhqZC9l9lLTxzEXAB2I4zNBoRyji8YbcQXl9a3foxAVrYfNQNcZP9Vuusm/OdBZKaJQX4hOsAegVv+0266apX3D6fucxakHFqizbTOqCNWaFAHAh6tn0vNSplElZn6B9A0CGsUsJhaT1U2gf3RdcvBe2skXLakSg5sSlegiBUyw+AyUN9ROhYL0pahP3h0IZByhLQolYqvI/FwaT7ZJQB7/igyZBFK/NnvcXVdJz8ni1NjqEZvuNck9UUkx7m19hOUrtTQcA/or/qMl8uvs3sRjjdLD3NU6+5e+FQzfb5dYfytv+8LAHSnQ2x34o2QZ9oQcEhHKPz77Uv7DNSy2093WeQsxKhwO7NmyFdIMNdOzuUJMEpJ3Ma3OM"
+    },
+    {
       "id": "art-sql",
       "name": "Art SQL API",
       "version": "0.1.2",
