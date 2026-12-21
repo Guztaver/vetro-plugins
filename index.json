@@ -373,6 +373,20 @@
       "signature": "aJx39QvnUSUX+D/YfjTpPR8U4rs7Kyndg0tOcAA9tVFFvX8b0Mhh/mfr4Wq88NG3k7fK/chMSzOS8uTgWf7pnrIm/McYw1ECzyTxaW6ridetO2rKbKFJN2ERsBJpWJwMsA6oZcuBHdggst8uiXKWxWsQWupJY+/P9c5tJqDMRcgDOKIlv825hM7Q1cPOYZtSQs2ia5xwwtRdVcHnY1WmeY8kKeF6EYyWFCsbrZZewof7qL5yng6EDqTkegg/VgpRG4LcvmsT8EMtUC1SkfXiWnLzFeAecvtJB7fORSmPrdDvfwy74QwcLRuv5biHX0KCF7DnXJI9r8D7XRLGJhY0wlSBxwvwsgU//eDqSiH2WrjNHqwuKnS1G1dMlHUn7d0pLGDaylxzuC7olSnEONP8YULd5Mtrf7hXJ/HxAB+JKC9yiklR8vbA7wYQzmIZ4Gkme50O343c8/ialoEZlwsN31VxpHbPMnVHX1iqBkq+LX+Drm7BjbUlmA57Nh75/OTa"
     },
     {
+      "id": "xinput-pads",
+      "name": "XInput pads",
+      "version": "0.1.2",
+      "author": "mlopezsegura",
+      "description": "Gives the TV's Xbox driver (xpad) the XInput-mode controllers it doesn't know, such as GameSir receivers, after every restart.",
+      "permissions": [
+        "exec"
+      ],
+      "url": "dist/xinput-pads-0.1.2.vplugin",
+      "sha256": "0971e706a840cc52a689ff2193fbec68096eb72af4cc14a6429b035beb78ce94",
+      "size": 31898,
+      "signature": "Cb7UM5P8jea7UJxfGgPaH/yXhgDJTkvcH/c+4N/HvUtIT8NeGF1cEYvTkpAtam+HnMNtqPQQDX8nFS59rB00gb0KiaE4eGs/oEAWXZ/Ju6iXubTChbAyLG7xXr6UnGKA9mnqVCJCFOUONf1KnTO6oS2GRmCNdqdIX///C5sY9FQQ5CeitqtwBDmFrXQJcqcqyFbbJ5HIVtdbUB8uz1OrmAFkt8LxXFk9T29LJweSCOpEqNZfig7Y8k85U11+kCOzP5pF5BLm5lFjjZR2gOstOXo2SIVpMriq21vadSAdErjUxGUosgstRd9Xfj0gQsc8WDwhWAkLXJRZVK+edN7EBMeA9FU6DBd2sH2zv72Z3+jHA7Zhy/HhbbhTSyKlTSfxHJxK/5RxVVjUyYSpfTDb7G1rlqjmufTi9Kaj4xKNg+Veoe3DPtwwJ5T+6LBxzzoTskR7KX0an2Rn0sXD8uG2UdT+IWxzI0G/4b827Ba6W8SMu0OwqAjaBJB7RPesBi6T"
+    },
+    {
       "id": "youtube",
       "name": "Ad-free YouTube",
       "version": "0.5.3",
