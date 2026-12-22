@@ -369,8 +369,8 @@
         "exec"
       ],
       "url": "dist/xtream-1.0.0.vplugin",
-      "sha256": "2c976b71268be7f2e11b1dba602b1ddfeaa8ebd529c45163903a834d0da663a9",
-      "size": 43204,
+      "sha256": "57a5a2ca8f65a1ae064c094733081c4870d98f3771dbf44105835d90d315ca63",
+      "size": 44086,
       "intercepts": [
         {
           "appId": "local.xtream.catalog",

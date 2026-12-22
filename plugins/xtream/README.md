@@ -96,9 +96,10 @@ The Shard's own routes (`/plugins/xtream/api/…`) are `ui`, `config` (GET/POST)
 
 ## Tested
 
-- Samsung UN70AU7700 (2021, Tizen 6.0, firmware T-KSU2EUABC-2310.0), Vetro 0.7.7, root connected.
-- The catalog loaded 4,523 channels, and the player opened and reopened 5 times in a row.
-- **Not verified yet (pending):** video playback of a channel, the Home block, and the Control center card.
+- Samsung UN70AU7700 (2021, Tizen 6.0, firmware T-KSU2EUABC-2310.0), Vetro 0.7.7, root connected. This is the build of this PR, installed from `dist/xtream-1.0.0.vplugin`.
+- Before configuring: `config` answered `configured: false` and `health` answered the "bridge not configured" message. After saving the host and port through the form route: `health` returned 4,523 channels. A host with a space and a port of 99999 was refused and the saved config did not change.
+- The player opened on the catalog page 3 times in a row (the first took 5 s, the next two 0.5 s each), and one channel (`Globo SP FHD`) was started through `play/<id>`. The bridge log showed `player_playing` and `player_progress` for that channel and its segments 1319 to 1324 delivered in order, over about 35 s. The log also showed one `player_error_media4`, after which the page switched to the TV's native HLS engine: that is how this TV behaves with the bridge's MSE path.
+- **Not verified yet (pending):** the Home block and the Control center card on the TV screen, picture and sound of the channel (only the bridge log and the helper's own reports were read), and Vetro versions other than 0.7.7.
 
 ## Helper source and build
 
